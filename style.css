@@ -1,0 +1,251 @@
+/* ----------------- ESTILOS GENERALES ----------------- */
+body {
+    overflow-x: hidden;
+    margin: 0;
+    padding: 0;
+    background-image: url('./imagen/imagen_Fondo.png');
+    background-size: cover;
+    background-repeat: no-repeat; 
+    background-attachment: fixed; 
+    background-position: center; 
+}
+
+/* ----------------- CONTENEDORES PRINCIPALES ----------------- */
+#FondoUno {
+    padding: 6vh;
+    height: 40vh;
+    width: 100vh;
+    margin: 5vh 10vh 7vh 35vh;
+    display: flex;
+    border-radius: 8vh;
+}
+
+#FondoDos {
+    padding: 6vh;
+    height: 40vh;
+    width: 200vh;
+    margin: 35vh 0vh 7vh 20vh;
+    display: flex;
+}
+
+/* ----------------- LOGIN ----------------- */
+#TituloLogin {
+    background: none;
+    color: black;
+    margin: 6vh 0vh 10vh 10vh;
+    font-size: 8vh;
+}
+
+#loginIzq {
+    background-color: #7BDEFE;
+    margin: 1vh 0vh 1vh 5vh;
+    padding: 10vh 20vh;
+    width: 95vh;
+    height: 65vh;
+    border: 1px solid #000000;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.4); /* Sombra del contenedor */
+    border-radius: 8vh;
+}
+
+.inputLogin {
+    background-color: #ffffff;
+    border: none;
+    width: 40vh;
+    height: 5vh;
+    border-radius: 2vh;
+    margin: 2vh 0vh;
+}
+
+/* ----------------- REGISTRATE (LOGIN DERECHO) ----------------- */
+#Registrate {
+    background: linear-gradient(to right, #56b7f0c5, #b7dcdece, #b7dcdece, #56b7f0c5);
+    margin: 6vh 10vh 1vh 0vh;
+    padding: 10vh 10vh;
+    width: 85vh;
+    height: 53vh;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.8); /* Sombra del contenedor */
+}
+
+#registrateH3 {
+    width: 50vh;
+    margin: 10vh 0vh;
+    font-size: 4vh;
+    text-align: center;
+}
+
+/* ----------------- BOTONES ----------------- */
+#btnSection_uno,
+#btn_login,
+#btnSectionlogin,
+#btnRegistrarme {
+    background-color: black;
+    color: #ffffff;
+    border-radius: 3vh;
+    transition: background-color 0.3s ease;
+}
+
+#btnSection_uno {
+    padding: 4vh;
+    width: 25vh;
+    border-color: #ffffff;
+    margin: 0vh 11vh;
+}
+
+#btnSection_uno:hover {
+    background-color: rgb(194, 237, 245);
+    color: black;
+}
+
+#btn_login {
+    padding: 2vh;
+    width: 15vh;
+    height: 7vh;
+    border-color: #ffffff;
+    margin: 0vh 11vh;
+}
+
+#btn_login:hover {
+    background-color: rgb(194, 237, 245);
+    color: black;
+}
+
+#btnSectionlogin {
+    padding: 4vh;
+    width: 25vh;
+    border-color: #ffffff;
+    margin: 4vh 11vh;
+}
+
+#btnSectionlogin:hover {
+    background-color: rgb(194, 237, 245);
+    color: black;
+}
+
+#btnRegistrarme {
+    padding: 2vh;
+    width: 15vh;
+    height: 7vh;
+    border-color: #ffffff;
+    margin: 2vh 35vh;
+}
+
+#btnRegistrarme:hover {
+    background-color: rgb(194, 237, 245);
+    color: black;
+}
+
+/* ----------------- APARTADO DE REGISTRO IZQUIERDO ----------------- */
+#SectionRegistroIzq {
+    background-color: #7BDEFE;
+    margin: 1vh 0vh 1vh 0vh;
+    padding: 5vh;
+    width: 85vh;
+    height: 78vh;
+    border: 1px solid #000000;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.4); /* Sombra del contenedor */
+    border-radius: 8vh;
+}
+
+#TituloRegistro {
+    background: none;
+    color: black;
+    margin: 0vh 0vh 5vh 30vh;
+}
+
+#LoguearseH3 {
+    width: 50vh;
+    margin: 18vh 0vh 6vh 6vh;
+}
+
+#LoginSectionDos {
+    background: linear-gradient(to right, #56b7f0c5, #b7dcdece, #b7dcdece, #56b7f0c5);
+    margin: 9vh 0vh 1vh 13.5vh;
+    padding: 5vh 6vh;
+    width: 50vh;
+    height: 58vh;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.8); /* Sombra del contenedor */
+}
+
+/* ----------------- CAMPOS DEL FORMULARIO ----------------- */
+.filaDerecha,
+.filaIzq {
+    background-color: #ffffff;
+    border: none;
+    width: 40vh;
+    height: 5vh;
+    border-radius: 2vh;
+    margin: 1vh 0vh; /* filaDerecha */
+}
+
+.filaIzq {
+    margin: 1vh 1vh; /* filaIzq */
+}
+
+.fechaDeNac {
+    margin: 0vh 8.5vh;
+}
+
+/* ----------------- RESULTADOS DE CONTRASEÑAS ----------------- */
+#TxtResultante {
+    background-color: #0000006c;
+    width: 35vh;
+    padding: 2vh;
+    border-radius: 2vh;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 4px rgb(129, 10, 10); /* Sombra del texto */
+}
+
+#Error {
+    color: rgb(211, 25, 25);
+}
+
+.Coincidieron {
+    color: green;
+}
+
+/* ----------------- ANIMACIONES DE DESPLAZAMIENTO ----------------- */
+/* Desplazar fuera del formulario hacia la izquierda */
+@keyframes slide-left {
+    from { transform: translateX(0); }
+    to { transform: translateX(-100%); }
+}
+
+/* Desplazar fuera del formulario hacia la derecha */
+@keyframes slide-right {
+    from { transform: translateX(0); }
+    to { transform: translateX(100%); }
+}
+
+/* Deslizar dentro desde la derecha */
+@keyframes slide-in-left {
+    from { transform: translateX(100%); }
+    to { transform: translateX(0); }
+}
+
+/* Deslizar dentro desde la izquierda */
+@keyframes slide-in-right {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+}
+
+/* Formularios ocultos con animación */
+.ocultar-left {
+    animation: slide-left 1s ease-out;
+    display: none;
+}
+
+.ocultar-right {
+    animation: slide-right 1s ease-out;
+    display: none;
+}
+
+/* Formularios visibles con animación */
+.visible-left {
+    display: block;
+    animation: slide-in-left 1s ease-out;
+}
+
+.visible-right {
+    display: block;
+    animation: slide-in-right 1s ease-out;
+}

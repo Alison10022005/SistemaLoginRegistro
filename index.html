@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoginUno</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <main>
+
+        <!-- ================= LOGIN ================= -->
+        <div id="FondoUno" class="Oculto">
+
+            <section id="loginIzq">
+                <h2 id="TituloLogin">Login</h2>
+
+                <!-- Campo para usuario -->
+                <input id="InputUsuario" class="inputLogin" type="usuario" placeholder="Usuario">
+                <br><br>
+
+                <!-- Campo para contraseña -->
+                <input id="InputContrasena" class="inputLogin" type="contrasena" placeholder="Contraseña">
+                
+                <!-- Checkbox para mostrar contraseña -->
+                <section id="VerContraseña">
+                    <input type="checkbox" id="show-password" onclick="togglePassword()">
+                    <label for="show-password">Ver contraseña</label>
+                </section>
+
+                <br><br><br>
+
+                <!-- Botón de ingreso -->
+                <button id="btn_login">Ingresar</button>
+            </section>
+
+            <!-- Sección para invitar al registro -->
+            <section id="Registrate">
+                <h3 id="registrateH3">Si no tienes una cuenta, Registrate:</h3>
+                <br><br>
+                <button id="btnSection_uno">Registrate</button>
+            </section>
+        </div>
+
+        <!-- ================= REGISTRO ================= -->
+        <div id="FondoDos" class="Visible">
+
+            <!-- Botón para volver al login -->
+            <section id="LoginSectionDos">
+                <h2 id="LoguearseH3">Ya tengo una cuenta:</h2>
+                <button id="btnSectionlogin">Iniciar sesión</button>
+            </section>
+
+            <section id="SectionRegistroIzq">
+                <h2 id="TituloRegistro">Registrarme:</h2>
+
+                <!-- Campos de registro -->
+                <input id="InputNombre" class="filaDerecha" type="text" placeholder="Nombre*">
+                <input id="InputApellido" class="filaIzq" type="text" placeholder="Apellido*">
+                <br><br>
+                
+                <!-- Selección de tipo de documento -->
+                <select class="filaDerecha" id="opciones" name="opciones">
+                    <option value="opcion1">Tipo de documento</option>
+                    <option value="opcion1">Cédula de Ciudadanía</option>
+                    <option value="opcion2">Tarjeta de Identificación</option>
+                    <option value="opcion3">Tarjeta de Residencia Permanente</option>
+                    <option value="opcion2">Cédula extranjera</option>
+                    <option value="opcion2">Tarjeta de identidad extranjera</option>
+                </select>
+
+                <!-- Número de documento -->
+                <input id="NumeroDocumento" class="filaIzq" type="text" placeholder="Número de identidad*">
+                <br><br>
+                
+                <!-- Fecha de nacimiento -->
+                <label class="filaDerecha fechaDeNac" for="fecha-nacimiento">Fecha de Nacimiento:</label>
+                <input class="filaIzq" type="date" id="fecha-nacimiento" name="fecha-nacimiento" min="1900-01-01" max="2024-12-31">
+                <br><br>
+                
+                <!-- Correo -->
+                <input id="CorreoElectronicoRegistro" class="filaDerecha" type="text" placeholder="Correo electrónico*">
+                <input id="CorreoAsignado" class="filaIzq" type="text" placeholder="Correo asignado automáticamente">
+                <br><br>
+                
+                <!-- Contraseña -->
+                <input id="CrearContraseña" class="filaDerecha" type="text" placeholder="Crea una contraseña">
+                <input id="ConfirmarContraseña" class="filaIzq" type="text" placeholder="Confirma contraseña">
+
+                <!-- Checkbox para ver contraseña -->
+                <input type="checkbox" id="VerContraseñaDelRegistro" onclick="togglePassword()">
+                <label for="show-password">Ver contraseña</label>
+                <br><br>
+
+                <!-- Mensajes de validación -->
+                <p id="TxtResultante">*Texto según corresponda*</p>
+
+                <!-- Botón de registro -->
+                <button id="btnRegistrarme">Registrarme</button>
+            </section>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="index.js"></script>
+    <script src="/Registro.js"></script>
+</body>
+</html>
